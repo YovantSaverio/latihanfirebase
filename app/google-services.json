@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "46388562491",
+    "firebase_url": "https://latihan01-94553-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "latihan01-94553",
+    "storage_bucket": "latihan01-94553.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46388562491:android:f783dbf19dc61f890eaa1e",
+        "android_client_info": {
+          "package_name": "com.example.latihanfirebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "46388562491-j48ma8glarofuskc9475u5kcn0u6ap89.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfcWwFSvnqVz9BUk9tMFXe_eI7fwgxMbw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "46388562491-j48ma8glarofuskc9475u5kcn0u6ap89.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46388562491:android:26d8904016e73c830eaa1e",
+        "android_client_info": {
+          "package_name": "om.example.latihanfirebasetest"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "46388562491-j48ma8glarofuskc9475u5kcn0u6ap89.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfcWwFSvnqVz9BUk9tMFXe_eI7fwgxMbw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "46388562491-j48ma8glarofuskc9475u5kcn0u6ap89.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
